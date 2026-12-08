@@ -2,7 +2,7 @@ name: "speedrun-timer"
 displayName: "Speedrun Timer"
 author: "The_King61"
 description: "Timing-only mod for Mindustry speedruns. Shows RTA and IGT on screen and controls LiveSplit automatically. Does not change gameplay."
-version: "1.1"
+version: "1.2"
 minGameVersion: "154"
 main: "speedruntimer.SpeedrunTimerMod"
 java: true

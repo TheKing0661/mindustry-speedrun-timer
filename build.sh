@@ -7,5 +7,6 @@ rm -rf build
 mkdir -p build/classes
 javac --release 8 -cp "$MINDUSTRY_JAR" -d build/classes src/speedruntimer/*.java
 cp mod.hjson build/classes/
-(cd build/classes && jar cf ../SpeedrunTimer.jar mod.hjson speedruntimer/*.class)
+cp -r bundles build/classes/
+(cd build/classes && jar cf ../SpeedrunTimer.jar mod.hjson bundles speedruntimer/*.class)
 echo "Built build/SpeedrunTimer.jar"
